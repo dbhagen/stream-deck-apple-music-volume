@@ -10,6 +10,6 @@
     "test": "node --test test/plugin.test.js"
   },
   "dependencies": {
-    "ws": "^8.21.0"
+    "ws": "^8.23.0"
   }
 }
